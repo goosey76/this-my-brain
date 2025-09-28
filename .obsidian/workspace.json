@@ -11,22 +11,24 @@
             "id": "f1c9abf825337e35",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.9.12"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.9.12"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           },
           {
-            "id": "c20269041d7656f6",
+            "id": "65f5b18d155d5b5c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "First Commit.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "First Commit"
             }
           }
         ],
@@ -156,13 +158,23 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "5104fe91431d2aff",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -176,8 +188,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c20269041d7656f6",
+  "active": "65f5b18d155d5b5c",
   "lastOpenFiles": [
+    "First Commit.md",
+    "Untitled.canvas",
+    "2025-09-28.md",
+    "Untitled.base",
     "Welcome.md",
     "create a link.md"
   ]
